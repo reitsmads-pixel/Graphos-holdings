@@ -1,0 +1,32 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Manifesto",
+  "theme": "ink",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Ledge",
+  "nav": "floating pill",
+  "footer": "mast",
+  "imagery": "none",
+  "photos": [],
+  "entry": "statement",
+  "fingerprint": "manifesto/ledge/pill/mast/ink/none",
+  "sections": [
+   "Hero",
+   "Statement",
+   "Split",
+   "Rows",
+   "Footer"
+  ],
+  "signature": "the company name at poster size on the base of a white screen",
+  "waived": [
+   "22",
+   "77",
+   "78"
+  ],
+  "prompt": "company page for a software holding company; visitors verify the company and reach its two education products",
+  "date": "2026-12-22"
+ }
+]

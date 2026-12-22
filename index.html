@@ -6,110 +6,111 @@
   <title>Graphos Holdings</title>
   <meta name="description" content="Graphos Holdings is a software holding company and the developer behind Afripraat and Educlicklab.">
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
-  <link rel="preload" href="assets/fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
-  <header class="site-header">
+  <header class="nav">
     <div class="container">
-      <a class="brand" href="#top">
-        <img src="assets/logo.svg" alt="">
-        <span>Graphos Holdings</span>
-      </a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="nav__pill">
+        <a class="nav__brand brand" href="#top" aria-label="Graphos Holdings, home">
+          <img src="assets/logo.svg" alt="" width="28" height="28">
+          <span>Graphos Holdings</span>
+        </a>
+        <nav class="nav__links links" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#products">Products</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main id="top">
     <div class="hero">
+      <div class="container hero__field">
+        <img src="assets/logo.svg" alt="Graphos Holdings logo" width="320" height="320">
+      </div>
       <div class="container">
-        <div>
-          <h1>Graphos Holdings</h1>
-          <p class="lede">A software holding company building focused digital products for language, learning, and education.</p>
+        <h1>Graphos Holdings</h1>
+        <div class="cols hero__base">
+          <p class="lead lede">A software holding company building focused digital products for language, learning, and education.</p>
+          <a class="btn cta" href="#products">Explore our products</a>
         </div>
-        <dl class="facts">
-          <div>
-            <dt>Company</dt>
-            <dd>Graphos Holdings</dd>
-          </div>
-          <div>
-            <dt>Products</dt>
-            <dd><a href="#products">Afripraat, EduClickLab</a></dd>
-          </div>
-          <div>
-            <dt>Email</dt>
-            <dd><a href="mailto:info@graphosholdings.com">info@graphosholdings.com</a></dd>
-          </div>
-        </dl>
       </div>
     </div>
 
-    <section class="section" id="about">
-      <div class="container">
-        <h2>About</h2>
-        <div class="prose">
-          <p class="lead">Graphos Holdings is the parent company behind a growing portfolio of software products. We design, build, and operate applications with a focus on quality, simplicity, and real-world usefulness.</p>
-          <p>Each product under Graphos Holdings is developed and maintained by our team, and we stand behind everything we ship — from first release through ongoing support and updates.</p>
+    <section class="about" id="about">
+      <div class="container cols">
+        <h2>About Graphos Holdings</h2>
+        <div class="about__body">
+          <p class="statement">Graphos Holdings is the parent company behind a growing portfolio of software products. We design, build, and operate applications with a focus on quality, simplicity, and real-world usefulness.</p>
+          <p>Each product under Graphos Holdings is developed and maintained by our team, and we stand behind everything we ship, from first release through ongoing support and updates.</p>
         </div>
       </div>
     </section>
 
-    <section class="section products" id="products">
+    <section class="products" id="products">
       <div class="container">
         <h2>Products</h2>
-        <ul class="product-list">
-          <li class="product">
-            <img class="product-logo" src="assets/afripraat-logo.png" alt="Afripraat logo">
-            <div>
-              <h3>Afripraat</h3>
-              <p class="category">Language learning</p>
-              <p class="desc">An Afrikaans learning app for Grade 4–12 First Additional Language learners. Learners type every word, building vocabulary and grammar — from STOMPI word order to the double negative — with free classroom tools for teachers.</p>
-              <a class="visit" href="https://afripraat.co.za" target="_blank" rel="noopener">afripraat.co.za →</a>
-            </div>
-          </li>
-          <li class="product">
-            <img class="product-logo" src="assets/educlicklab-logo.png" alt="EduClickLab logo">
-            <div>
-              <h3>EduClickLab</h3>
-              <p class="category">Education admin</p>
-              <p class="desc">School admin, simplified. An AI-powered suite that brings everyday school tasks into one place — report comments, duty rosters, substitution and invigilation timetables, attendance and more.</p>
-              <a class="visit" href="https://educlicklab.co.za" target="_blank" rel="noopener">educlicklab.co.za →</a>
-            </div>
-          </li>
-        </ul>
+
+        <article class="product card cols">
+          <figure class="product__mark">
+            <img class="product-logo" src="assets/afripraat-logo.png" alt="Afripraat logo" width="594" height="420">
+          </figure>
+          <div class="product__text">
+            <h3>Afripraat</h3>
+            <p class="product__kind tag">Language learning</p>
+            <p>An Afrikaans learning app for Grade 4 to 12 First Additional Language learners. Learners type every word, building vocabulary and grammar, from STOMPI word order to the double negative, with free classroom tools for teachers.</p>
+            <a class="site-link" href="https://afripraat.co.za" target="_blank" rel="noopener">Visit afripraat.co.za</a>
+          </div>
+        </article>
+
+        <article class="product product--mirrored card cols">
+          <figure class="product__mark">
+            <img class="product-logo" src="assets/educlicklab-logo.png" alt="EduClickLab logo" width="666" height="375">
+          </figure>
+          <div class="product__text">
+            <h3>EduClickLab</h3>
+            <p class="product__kind tag">Education admin</p>
+            <p>School admin, simplified. An AI-powered suite that brings everyday school tasks into one place: report comments, duty rosters, substitution and invigilation timetables, attendance and more.</p>
+            <a class="site-link" href="https://educlicklab.co.za" target="_blank" rel="noopener">Visit educlicklab.co.za</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section" id="contact">
-      <div class="container">
+    <section class="contact" id="contact">
+      <div class="container cols">
         <h2>Contact</h2>
-        <dl class="facts">
-          <div>
-            <dt>Company</dt>
+        <dl class="panel">
+          <div class="row">
+            <dt class="label">Company</dt>
             <dd>Graphos Holdings</dd>
           </div>
-          <div>
-            <dt>Email</dt>
+          <div class="row">
+            <dt class="label">Email</dt>
             <dd><a href="mailto:info@graphosholdings.com">info@graphosholdings.com</a></dd>
           </div>
-          <div>
-            <dt>Support</dt>
-            <dd class="plain">For product support, reach out by email and we will respond as soon as possible.</dd>
+          <div class="row">
+            <dt class="label">Support</dt>
+            <dd>For product support, reach out by email and we will respond as soon as possible.</dd>
           </div>
         </dl>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="footer">
     <div class="container">
-      <div>&copy; 2026 Graphos Holdings. All rights reserved.</div>
-      <div><a href="privacy.html">Privacy Policy</a></div>
+      <div class="footer__mark">
+        <img src="assets/logo.svg" alt="" width="56" height="56">
+        Graphos Holdings
+      </div>
+      <div class="footer__line">
+        <div>&copy; 2026 Graphos Holdings. All rights reserved.</div>
+        <div><a href="privacy.html">Privacy Policy</a></div>
+      </div>
     </div>
   </footer>
 
