@@ -18,14 +18,14 @@
 
 :root {
   /* Colour */
-  --paper: #f5f2ec;
-  --paper-raised: #fbfaf7;
+  --paper: #ffffff;
+  --paper-raised: #f3f5f8;
   --ink: #13294b;
   --ink-deep: #0d1f3a;
   --text: #2b3648;
   --muted: #5b6577;
   --accent: #2f5f96;
-  --rule: #d9d3c7;
+  --rule: #d5dae2;
   --rule-strong: #13294b;
 
   /* Type */
