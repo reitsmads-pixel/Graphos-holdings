@@ -1,0 +1,154 @@
+/* Graphos Holdings — shared styles for every page.
+   Change colours, fonts and spacing here, not in the pages. */
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/newsreader-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Colour */
+  --paper: #f5f2ec;
+  --paper-raised: #fbfaf7;
+  --ink: #13294b;
+  --ink-deep: #0d1f3a;
+  --text: #2b3648;
+  --muted: #5b6577;
+  --accent: #2f5f96;
+  --rule: #d9d3c7;
+  --rule-strong: #13294b;
+
+  /* Type */
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* Space */
+  --gutter: clamp(20px, 5vw, 48px);
+  --section: clamp(56px, 9vw, 112px);
+  --measure: 62ch;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--paper);
+}
+
+img { max-width: 100%; display: block; }
+a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.container { max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter); }
+.container.narrow { max-width: 760px; }
+
+h1, h2, h3 { font-family: var(--serif); color: var(--ink); font-weight: 500; line-height: 1.1; letter-spacing: -0.01em; }
+
+/* ---------- Header ---------- */
+.site-header { border-bottom: 1px solid var(--rule); }
+.site-header .container {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px 16px; padding-top: 18px; padding-bottom: 18px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); white-space: nowrap; }
+.brand img { width: 30px; height: 30px; }
+.brand span { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; letter-spacing: -0.01em; }
+.site-nav { display: flex; gap: clamp(16px, 3vw, 32px); }
+.site-nav a { color: var(--text); text-decoration: none; font-size: 0.95rem; font-weight: 500; }
+.site-nav a:hover { color: var(--accent); text-decoration: underline; }
+
+/* ---------- Hero ---------- */
+.hero { padding: clamp(56px, 10vw, 128px) 0 var(--section); }
+.hero .container {
+  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: clamp(40px, 6vw, 96px); align-items: end;
+}
+.hero h1 { font-size: clamp(3rem, 9vw, 6.5rem); font-weight: 400; letter-spacing: -0.03em; line-height: 0.95; }
+.hero .lede {
+  margin-top: clamp(20px, 3vw, 32px); max-width: 30ch;
+  font-family: var(--serif); font-size: clamp(1.3rem, 2.4vw, 1.75rem); line-height: 1.3; color: var(--text);
+}
+
+/* Fact list: label on the left, value on the right, hairlines between */
+.facts { border-top: 2px solid var(--rule-strong); }
+.facts div {
+  display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 16px;
+  padding: 14px 0; border-bottom: 1px solid var(--rule);
+}
+.facts dt { font-size: 0.875rem; color: var(--muted); padding-top: 0.15em; }
+.facts dd { color: var(--ink); font-weight: 500; overflow-wrap: anywhere; }
+.facts dd.plain { font-weight: 400; color: var(--text); }
+
+/* ---------- Sections ---------- */
+.section { padding: var(--section) 0; border-top: 1px solid var(--rule); }
+.section .container {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: 24px clamp(32px, 5vw, 80px);
+}
+.section h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.prose { max-width: var(--measure); }
+.prose p + p { margin-top: 1em; }
+.prose .lead { font-family: var(--serif); font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.4; color: var(--ink); }
+
+/* ---------- Products ---------- */
+.products { background: var(--paper-raised); }
+.product-list { list-style: none; border-top: 2px solid var(--rule-strong); }
+.product {
+  display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 16px clamp(24px, 4vw, 48px);
+  align-items: start; padding: clamp(28px, 4vw, 40px) 0; border-bottom: 1px solid var(--rule);
+}
+.product-logo { height: 72px; width: auto; max-width: 150px; object-fit: contain; object-position: left top; }
+.product h3 { font-size: 1.6rem; }
+.product .category { margin-top: 4px; font-size: 0.875rem; color: var(--muted); }
+.product p.desc { margin-top: 12px; max-width: var(--measure); }
+.product .visit { display: inline-block; margin-top: 14px; font-weight: 600; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--ink-deep); color: #a9b8cf; font-size: 0.9rem; }
+.site-footer .container {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  gap: 12px 24px; padding-top: 32px; padding-bottom: 32px;
+}
+.site-footer a { color: #dbe5f2; }
+.site-footer a:hover { color: #ffffff; }
+.site-footer a:focus-visible { outline-color: #dbe5f2; }
+
+/* ---------- Policy page ---------- */
+.policy { padding: clamp(48px, 8vw, 96px) 0 var(--section); }
+.policy h1 { font-size: clamp(2.4rem, 6vw, 3.75rem); font-weight: 400; letter-spacing: -0.02em; }
+.policy .updated { margin-top: 12px; color: var(--muted); font-size: 0.9rem; }
+.policy .body { margin-top: 40px; border-top: 2px solid var(--rule-strong); padding-top: 32px; max-width: var(--measure); }
+.policy h2 { font-size: 1.4rem; margin: 2em 0 0.4em; }
+.policy ul { padding-left: 1.2em; margin-top: 0.5em; }
+.policy li + li { margin-top: 0.35em; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 760px) {
+  .hero .container, .section .container { grid-template-columns: 1fr; }
+  .hero .container { align-items: start; }
+}
+@media (max-width: 520px) {
+  .brand { gap: 7px; }
+  .brand img { width: 24px; height: 24px; }
+  .brand span { font-size: 1rem; }
+  .site-nav { gap: 12px; }
+  .site-nav a { font-size: 0.8125rem; }
+  .product { grid-template-columns: 1fr; }
+  .product-logo { height: 60px; }
+}

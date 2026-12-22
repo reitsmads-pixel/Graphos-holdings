@@ -6,6 +6,8 @@ Static website for **Graphos Holdings**, the company behind Afripraat and Educli
 
 - `index.html` — main page (about, products, contact)
 - `privacy.html` — privacy policy
+- `assets/site.css` — shared styles (colours, fonts, spacing) for both pages
+- `assets/fonts/` — self-hosted fonts (Newsreader, Instrument Sans; SIL Open Font License)
 - `assets/logo.svg` — Graphos Holdings logo
 
 ## Hosting with GitHub Pages

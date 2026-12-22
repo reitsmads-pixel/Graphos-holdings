@@ -5,55 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy — Graphos Holdings</title>
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
-  <style>
-    :root {
-      --navy: #13294b;
-      --navy-deep: #0d1f3a;
-      --blue: #3b6ea5;
-      --ink: #22304a;
-      --muted: #5a6a84;
-      --bg: #f7f9fc;
-      --line: #e3e9f2;
-    }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--ink); background: var(--bg); line-height: 1.7;
-    }
-    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
-    header {
-      background: #fff; border-bottom: 1px solid var(--line); padding: 14px 0;
-    }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-    .brand img { width: 36px; height: 36px; }
-    .brand-name { font-weight: 700; letter-spacing: 0.08em; color: var(--navy); }
-    main { padding: 56px 0 80px; }
-    h1 { color: var(--navy); font-size: 1.9rem; margin-bottom: 6px; }
-    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 32px; }
-    h2 { color: var(--navy); font-size: 1.2rem; margin: 30px 0 8px; }
-    p, li { color: var(--muted); font-size: 1rem; }
-    ul { padding-left: 22px; margin-top: 6px; }
-    a { color: var(--blue); }
-    footer {
-      background: var(--navy-deep); color: #9fb3cf; padding: 28px 0; font-size: 0.9rem;
-    }
-    footer a { color: #c6d6ea; }
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html">
-        <img src="assets/logo.svg" alt="Graphos Holdings logo">
-        <span class="brand-name">GRAPHOS HOLDINGS</span>
+        <img src="assets/logo.svg" alt="">
+        <span>Graphos Holdings</span>
       </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <div class="container">
+  <main class="policy">
+    <div class="container narrow">
       <h1>Privacy Policy</h1>
       <div class="updated">Last updated: September 2026</div>
+      <div class="body">
 
       <p>Graphos Holdings ("we", "us", or "our") operates this website and develops software products, including Afripraat and Educlicklab. This policy explains how we handle information across our website and products.</p>
 
@@ -88,12 +59,14 @@
 
       <h2>Contact us</h2>
       <p>If you have any questions about this policy, contact us at <a href="mailto:info@graphosholdings.com">info@graphosholdings.com</a>.</p>
+      </div>
     </div>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      &copy; 2026 Graphos Holdings &nbsp;·&nbsp; <a href="index.html">Home</a>
+      <div>&copy; 2026 Graphos Holdings. All rights reserved.</div>
+      <div><a href="index.html">Home</a></div>
     </div>
   </footer>
 </body>
